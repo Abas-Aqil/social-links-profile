@@ -32,7 +32,7 @@ https://github.com/Abas-Aqil/social-links-profile
 
 ## Frontend Mentor Solution
 
-https://www.frontendmentor.io/solutions/YOUR-SOLUTION-LINK
+https://www.frontendmentor.io/solutions/social-links-profile-7mKS8ywnqm
 
 ## Author
 
